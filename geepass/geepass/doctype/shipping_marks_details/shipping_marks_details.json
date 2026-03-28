@@ -1,0 +1,45 @@
+{
+ "creation": "2019-12-09 16:54:10.417905",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "shipping_marks",
+  "image",
+  "image_side_marks"
+ ],
+ "fields": [
+  {
+   "fieldname": "shipping_marks",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Shipping Marks",
+   "options": "Shipping Marks"
+  },
+  {
+   "fetch_from": "shipping_marks.images_shipping",
+   "fieldname": "image",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Image Side Marks"
+  },
+  {
+   "fetch_from": "shipping_marks.images_side",
+   "fieldname": "image_side_marks",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Image Side Marks"
+  }
+ ],
+ "istable": 1,
+ "modified": "2020-01-07 13:51:20.120471",
+ "modified_by": "Administrator",
+ "module": "Geepass",
+ "name": "Shipping Marks Details",
+ "owner": "shubham@firsterp.in",
+ "permissions": [],
+ "quick_entry": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}

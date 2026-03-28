@@ -1,0 +1,129 @@
+{
+ "actions": [],
+ "autoname": "field:cartons_name",
+ "creation": "2019-12-13 11:28:40.195934",
+ "doctype": "DocType",
+ "document_type": "Document",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "cartons_name",
+  "in_document",
+  "out_document",
+  "column_break_4",
+  "item",
+  "qty",
+  "pending_qty",
+  "section_break_8",
+  "table"
+ ],
+ "fields": [
+  {
+   "fieldname": "cartons_name",
+   "fieldtype": "Data",
+   "label": "Carton Name",
+   "unique": 1
+  },
+  {
+   "fieldname": "in_document",
+   "fieldtype": "Data",
+   "label": "In Document"
+  },
+  {
+   "fieldname": "out_document",
+   "fieldtype": "Data",
+   "label": "Out Document"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "item",
+   "fieldtype": "Link",
+   "label": "Item",
+   "options": "Item"
+  },
+  {
+   "fieldname": "qty",
+   "fieldtype": "Float",
+   "label": "Qty"
+  },
+  {
+   "fieldname": "pending_qty",
+   "fieldtype": "Float",
+   "label": "Pending Qty"
+  },
+  {
+   "fieldname": "section_break_8",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "table",
+   "fieldtype": "Table",
+   "label": "Table",
+   "options": "Carton Item"
+  }
+ ],
+ "links": [],
+ "modified": "2020-01-07 16:12:07.903033",
+ "modified_by": "Administrator",
+ "module": "Geepass",
+ "name": "Carton Details",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "PO Submission",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Accounts User",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "PO Creation",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "quick_entry": 1,
+ "show_name_in_global_search": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}

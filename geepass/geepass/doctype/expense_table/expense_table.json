@@ -1,0 +1,38 @@
+{
+ "creation": "2020-01-06 18:51:35.871098",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "expense",
+  "rate"
+ ],
+ "fields": [
+  {
+   "fieldname": "expense",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Expense",
+   "options": "Expense"
+  },
+  {
+   "fetch_from": "expense.rate",
+   "fieldname": "rate",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Rate",
+   "read_only": 1
+  }
+ ],
+ "istable": 1,
+ "modified": "2020-01-07 11:32:48.820601",
+ "modified_by": "Administrator",
+ "module": "Geepass",
+ "name": "Expense Table",
+ "owner": "Administrator",
+ "permissions": [],
+ "quick_entry": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}

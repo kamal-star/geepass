@@ -1,0 +1,18 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.py
+include *.txt
+recursive-include geepass *.css
+recursive-include geepass *.csv
+recursive-include geepass *.html
+recursive-include geepass *.ico
+recursive-include geepass *.js
+recursive-include geepass *.json
+recursive-include geepass *.md
+recursive-include geepass *.png
+recursive-include geepass *.py
+recursive-include geepass *.svg
+recursive-include geepass *.txt
+recursive-exclude geepass *.pyc

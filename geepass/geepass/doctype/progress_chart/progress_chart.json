@@ -1,0 +1,67 @@
+{
+ "creation": "2019-12-17 14:32:23.985099",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "vendor_po",
+  "buyer_po",
+  "delivery_note",
+  "sales_invoice",
+  "po_date"
+ ],
+ "fields": [
+  {
+   "fieldname": "vendor_po",
+   "fieldtype": "Link",
+   "label": "Vendor PO",
+   "options": "Purchase Order"
+  },
+  {
+   "fieldname": "buyer_po",
+   "fieldtype": "Link",
+   "label": "Buyer PO",
+   "options": "Sales Order"
+  },
+  {
+   "fieldname": "delivery_note",
+   "fieldtype": "Link",
+   "label": "Delivery Note",
+   "options": "Delivery Note"
+  },
+  {
+   "fieldname": "sales_invoice",
+   "fieldtype": "Link",
+   "label": "Sales Invoice",
+   "options": "Sales Invoice"
+  },
+  {
+   "fieldname": "po_date",
+   "fieldtype": "Data",
+   "label": "PO Date"
+  }
+ ],
+ "modified": "2020-01-07 11:34:41.765933",
+ "modified_by": "Administrator",
+ "module": "Geepass",
+ "name": "Progress Chart",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "quick_entry": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}

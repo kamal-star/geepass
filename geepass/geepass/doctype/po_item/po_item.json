@@ -1,0 +1,173 @@
+{
+ "creation": "2019-11-25 17:09:59.663914",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "item_description",
+  "item",
+  "qty",
+  "uom",
+  "rate",
+  "column_break_6",
+  "brand",
+  "packing",
+  "size",
+  "style",
+  "colour",
+  "material",
+  "section_break_13",
+  "dubai_quantity",
+  "oman_quantity",
+  "riyadh_quantity",
+  "kuwait_quantity",
+  "bahrain_quantity",
+  "column_break_12",
+  "dubai_rate",
+  "oman_rate",
+  "riyadh_rate",
+  "kuwait_rate",
+  "bahrain__rate"
+ ],
+ "fields": [
+  {
+   "fieldname": "item_description",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Item Description",
+   "options": "MC Code Description"
+  },
+  {
+   "fieldname": "item",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Item",
+   "options": "Item"
+  },
+  {
+   "fieldname": "qty",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Qty"
+  },
+  {
+   "default": "Nos",
+   "fieldname": "uom",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "UOM",
+   "options": "UOM"
+  },
+  {
+   "fieldname": "rate",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Rate"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "brand",
+   "fieldtype": "Link",
+   "label": "Brand",
+   "options": "Brand"
+  },
+  {
+   "fieldname": "packing",
+   "fieldtype": "Link",
+   "label": "Packing",
+   "options": "Packing"
+  },
+  {
+   "fieldname": "size",
+   "fieldtype": "Link",
+   "label": "Size",
+   "options": "Size"
+  },
+  {
+   "fieldname": "style",
+   "fieldtype": "Data",
+   "label": "Style"
+  },
+  {
+   "fieldname": "colour",
+   "fieldtype": "Data",
+   "label": "Colour"
+  },
+  {
+   "fieldname": "material",
+   "fieldtype": "Data",
+   "label": "Material"
+  },
+  {
+   "fieldname": "section_break_13",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "dubai_quantity",
+   "fieldtype": "Int",
+   "label": "Dubai Quantity"
+  },
+  {
+   "fieldname": "oman_quantity",
+   "fieldtype": "Int",
+   "label": "Oman Quantity"
+  },
+  {
+   "fieldname": "riyadh_quantity",
+   "fieldtype": "Int",
+   "label": "Riyadh Quantity"
+  },
+  {
+   "fieldname": "kuwait_quantity",
+   "fieldtype": "Int",
+   "label": "Kuwait Quantity"
+  },
+  {
+   "fieldname": "bahrain_quantity",
+   "fieldtype": "Int",
+   "label": "Bahrain Quantity"
+  },
+  {
+   "fieldname": "column_break_12",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "dubai_rate",
+   "fieldtype": "Currency",
+   "label": "Dubai Rate"
+  },
+  {
+   "fieldname": "oman_rate",
+   "fieldtype": "Currency",
+   "label": "Oman Rate"
+  },
+  {
+   "fieldname": "riyadh_rate",
+   "fieldtype": "Currency",
+   "label": "Riyadh Rate"
+  },
+  {
+   "fieldname": "kuwait_rate",
+   "fieldtype": "Currency",
+   "label": "Kuwait Rate"
+  },
+  {
+   "fieldname": "bahrain__rate",
+   "fieldtype": "Currency",
+   "label": "Bahrain  Rate"
+  }
+ ],
+ "istable": 1,
+ "modified": "2020-01-07 11:35:03.400618",
+ "modified_by": "Administrator",
+ "module": "Geepass",
+ "name": "PO Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "quick_entry": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}

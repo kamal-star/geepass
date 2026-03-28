@@ -1,0 +1,35 @@
+{
+ "creation": "2019-12-02 11:31:15.465815",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "size",
+  "ratio"
+ ],
+ "fields": [
+  {
+   "fieldname": "size",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Size"
+  },
+  {
+   "fieldname": "ratio",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Ratio"
+  }
+ ],
+ "istable": 1,
+ "modified": "2020-01-07 13:49:03.843439",
+ "modified_by": "Administrator",
+ "module": "Geepass",
+ "name": "Table Size and Ratio",
+ "owner": "shubham@firsterp.in",
+ "permissions": [],
+ "quick_entry": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}

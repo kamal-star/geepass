@@ -1090,5 +1090,6 @@
    "value": "eval:doc.margin_type && doc.margin_rate_or_amount && doc.price_list_rate"
   }
  ],
- "sync_on_migrate": 1
+ "sync_on_migrate": 1,
+ "fields": []
 }
